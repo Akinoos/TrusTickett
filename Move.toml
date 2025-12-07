@@ -1,0 +1,15 @@
+[package]
+name = "event_badge"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+# SUI Framework'ünü GitHub üzerinden çekiyoruz.
+# Eğer 'devnet' kullanıyorsan rev kısmını "framework/devnet" yapabilirsin.
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+# Paket yayınlanana kadar adres 0x0 olarak kalmalı.
+# Yayınladıktan sonra bile burayı değiştirmene gerek kalmaz (otomatik halledilir) ama
+# kod içinde 'event_badge' ismini kullanarak bu adrese referans veririz.
+event_badge = "0x0"
